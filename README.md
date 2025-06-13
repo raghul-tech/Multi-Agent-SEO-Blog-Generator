@@ -9,11 +9,7 @@ Multi-Agent SEO Blog Generator is an AI-powered tool that automates the process 
 ```
 📂 Multi-Agent-SEO-Blog-Generator
 ├── 📂 blog
-│   ├── 📂 trending_hr-related_topic
-│       ├── 📄 trending_hr-related_topic.html
-│       ├── 📄 trending_hr-related_topic.md
-│       ├── 📄 trending_hr-related_topic.pdf
-│       ├── 📄 trending_hr-related_topic.txt
+│
 ├── 📂 img
 │   ├── 📄 output.png 
 ├── 📄 main.py         # Entry point for the blog generation process
