@@ -8,8 +8,6 @@ Multi-Agent SEO Blog Generator is an AI-powered tool that automates the process 
 ## System Architecture
 ```
 📂 Multi-Agent-SEO-Blog-Generator
-├── 📂 blog
-│
 ├── 📂 img
 │   ├── 📄 output.png 
 ├── 📄 main.py         # Entry point for the blog generation process
